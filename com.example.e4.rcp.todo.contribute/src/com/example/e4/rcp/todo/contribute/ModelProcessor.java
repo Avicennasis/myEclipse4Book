@@ -32,7 +32,7 @@ public class ModelProcessor {
 			List<MMenuElement> list = new ArrayList<MMenuElement>();
 			for (MMenuElement element : menu.getChildren()) {
 				System.out.println(element);
-				// Separaters have no label hence we
+				// Separators have no label hence we
 				// need to check for null
 				if (element.getLabel() != null) {
 					if (element.getLabel().contains("Exit")) {

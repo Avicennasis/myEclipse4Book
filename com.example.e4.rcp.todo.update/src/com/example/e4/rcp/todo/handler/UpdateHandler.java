@@ -62,7 +62,7 @@ public class UpdateHandler {
 				}
 
 				// Set location of artifact and metadata repo
-				// (Explain difference between meta und artifact repo)
+				// (Explain difference between meta and artifact repo)
 				operation.getProvisioningContext().setArtifactRepositories(
 						new URI[] { uri });
 				operation.getProvisioningContext().setMetadataRepositories(
@@ -111,7 +111,7 @@ public class UpdateHandler {
 								updates += update + "\n";
 							}
 							doInstall = MessageDialog.openQuestion(parent,
-									"Relly install updates?", updates);
+									"Really install updates?", updates);
 						}
 					});
 				}
